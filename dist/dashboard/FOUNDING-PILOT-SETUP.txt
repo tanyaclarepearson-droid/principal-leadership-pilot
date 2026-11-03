@@ -1,0 +1,43 @@
+PRINCIPAL LEADERSHIP DASHBOARD
+FOUNDING PILOT SETUP
+
+Purpose
+This package can support one manually managed, time-bound participant site.
+The access layer is disabled until the participant and dates are configured.
+
+Prepare one participant
+1. Make a separate copy of the complete site or a separate Netlify site.
+2. Open pilot-access-config.js in GitHub.
+3. Enter the participant name and a unique pilot ID.
+4. Enter the start and expiration timestamps, including the timezone offset.
+5. Confirm the contact email.
+6. Change enabled: false to enabled: true.
+7. Commit the change and allow Netlify to deploy.
+8. Test the link with fictional information before sharing it.
+
+Example 21-day access period
+startsAt: "2026-09-22T00:00:00-07:00"
+expiresAt: "2026-10-13T23:59:59-07:00"
+
+During the pilot
+The participant sees a banner with the expiration date and remaining days.
+Dashboard records continue to stay in that browser unless exported.
+
+At expiration
+Access pauses behind a continuation screen. The participant can request
+continued access and request a JSON backup download. Expiration does not
+intentionally delete the browser-local workspace.
+
+Continue or extend
+Edit expiresAt and redeploy to the SAME exact Netlify URL. Using the same URL
+allows the same browser to reach its existing local workspace again.
+
+If the URL must change
+Ask the participant to export a JSON backup from the old site and confirm the
+file exists before moving. Import the backup into the new site. Photo and video
+files do not travel in the JSON backup and must be preserved separately.
+
+Important boundary
+This is a trust-based access layer for a small founding cohort. It is not secure
+authentication, payment enforcement, or tamper-resistant licensing. A future
+scaled version would require accounts and server-verified entitlements.
