@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Coherence Works wave</title>
+  <defs>
+    <linearGradient id="wave" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#317bb1"/>
+      <stop offset=".5" stop-color="#4aaec7"/>
+      <stop offset="1" stop-color="#a2dedd"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#629bc7"/><stop offset="1" stop-color="#9fc9e1"/>
+    </linearGradient>
+    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9edadd"/><stop offset="1" stop-color="#d4f0e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="13" fill="#f7f8f3"/>
+  <g transform="translate(2 14) scale(.075 .15)">
+    <path fill="url(#wave)" d="M20 104C92 104 118 20 188 20C226 20 258 53 280 80C318 40 342 20 375 20C427 20 464 73 496 108C538 64 566 32 615 32C685 32 715 104 775 104C697 104 630 226 530 226C482 226 440 202 405 178C358 206 311 226 274 226C166 226 95 104 20 104Z"/>
+    <path fill="url(#blue)" d="M20 104C92 104 118 20 188 20C226 20 258 53 280 80C250 110 219 144 176 144C115 144 80 104 20 104Z"/>
+    <path fill="url(#aqua)" d="M280 80C318 40 342 20 375 20C427 20 464 73 496 108C460 146 434 163 375 163C337 163 308 117 280 80Z"/>
+    <path fill="url(#aqua)" d="M496 108C538 64 566 32 615 32C685 32 715 104 775 104C720 104 681 164 615 164C568 164 534 141 496 108Z"/>
+  </g>
+</svg>
